@@ -24,10 +24,14 @@
 
 ### Задание 1
 
+В веб-интерфейсе Zabbix Server создан пользовательский шаблон **«Задание 1» (`Zadanie_1`)**, в который добавлены два элемента данных (Items) для сбора загрузки процессора (`system.cpu.util`) и оперативной памяти (`vm.memory.size[pused]`) в процентах.
+
 <img width="2878" height="1182" alt="image" src="https://github.com/user-attachments/assets/9bcd6853-ac10-4404-8272-3c1ee5439fcd" />
 
 
 ### Задание 2
+
+На оба сервера установлен и настроен `zabbix-agent` (в `zabbix_agentd.conf` указан IP-адрес Zabbix Server и уникальные имена хостов `<фамилия и инициалы-1>` и `<фамилия и инициалы-2>`). Хосты добавлены в раздел **Data collection (Configuration) -> Hosts**, к ним привязан созданный шаблон **«Задание 1»**, оба агента успешно подключены (активен зелёный индикатор `ZBX`).
 
 <img width="2880" height="1115" alt="image" src="https://github.com/user-attachments/assets/14c59b9b-7bc0-42fa-8276-e26bcb5d69c7" />
 
@@ -41,6 +45,8 @@
 
 
 ### Задание 4
+
+В разделе **Dashboards** создан пользовательский дашборд с названием **«Задание 4»**, на котором размещены графики загрузки процессора (`CPU utilization (%)`) и оперативной памяти (`Memory utilization (%)`) в процентах по обоим подключённым хостам.
 
 <img width="2845" height="1444" alt="image" src="https://github.com/user-attachments/assets/6962557b-e374-4827-aa0a-c8f5c17c3bff" />
 
